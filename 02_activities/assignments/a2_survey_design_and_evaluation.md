@@ -44,26 +44,47 @@ The number of your chosen topic: `#`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The goal of this survey is to understand why employees in entry- and lower-level positions are leaving the company. It will help HR identify what changes can improve job satisfaction and retention.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+- Target Population: All current and recently departed employees in entry- and lower-level roles.
+- Sampling Frame: The company’s HR database with employee records.
+- Sampling Units: Individual employees.
+- Sampling Strategy: Stratified random sampling by department to ensure fair representation.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. How long have you worked (or did you work) at the company?
+☐ <6 months ☐ 6–12 months ☐ 1–2 years ☐ 2+ years
+
+2. How satisfied are you with your job overall?
+☐ Very satisfied ☐ Satisfied ☐ Neutral ☐ Dissatisfied ☐ Very dissatisfied
+
+3. How would you rate the support from your supervisor or manager?
+☐ Excellent ☐ Good ☐ Fair ☐ Poor
+
+4. What was the main reason you left (or are thinking of leaving)?
+☐ Pay ☐ Lack of growth ☐ Stress ☐ Management ☐ Work-life balance ☐ Other: _____
+
+5. Do you feel your work is valued by your team and management?
+☐ Always ☐ Often ☐ Sometimes ☐ Rarely ☐ Never
+
+6. How would you rate career growth opportunities in your department?
+☐ Excellent ☐ Good ☐ Fair ☐ Poor
+
+7. How would you describe the work-life balance at the company?
+☐ Excellent ☐ Good ☐ Fair ☐ Poor
+
+8. What changes would make your job more satisfying?
+.....
+
+9. Would you recommend this company as a good place to work?
+☐ Yes ☐ Maybe ☐ No
+
+10. Any additional comments about your experience?
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +92,25 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+- Sample Type: Probability (random) sample, stratified by region.
+- Sample Size: About 16,149 respondents.
+- Target Population: Canadians aged 15 and older living in private households in the ten provinces.
+- Sampling Frame: Telephone and address lists.
+- Survey Mode: Telephone interviews and online questionnaire.
+- Timeline: September to December 2018.
+- Response Rate: Around 59.5%.
+- Weights: Provided to adjust for nonresponse and ensure results represent all Canadians.
+- Data Processing: Data were cleaned, income linked to tax files, and some values imputed.
+- Sources of Error: Coverage issues (people without phones), nonresponse, mode differences, and recall errors.
+- Limitations: Lower response rate, some underrepresented groups, and small sample sizes for certain subgroups.
+
+Personal Evaluation
+
+The 2018 GSS used a solid design with random sampling and careful weighting, which makes it reliable overall. However, the response rate was not high, and adding online responses introduced some differences compared to earlier years.
+
+** Reference **
+- Statistics Canada – GSS on Giving, Volunteering and Participating (2018): https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234&utm_source=chatgpt.com
+- Volunteering counts: Formal and informal contributions of Canadians in 2018: https://www150.statcan.gc.ca/n1/pub/75-006-x/2021001/article/00002-eng.htm?utm_source=chatgpt.com
 ```
 
 ## Rubric
